@@ -1,0 +1,19 @@
+# Credenciais
+.env
+
+# Dados do hospital: nunca versionar
+data/
+*.dump
+*.sql
+*.docx
+*.doc
+*.pdf
+*.csv
+*.jsonl
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
